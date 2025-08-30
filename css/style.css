@@ -1,0 +1,263 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    line-height: 1.6;
+}
+
+header {
+    background: rgb(13, 175, 27);
+    color: white;
+    padding: 15px 0;
+    position: fixed;
+    width: 100%;
+    top: 0;
+    z-index: 1000;
+}
+
+header .container {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    width: 90%;
+    margin: auto;
+}
+
+header nav a {
+    color: white;
+    margin: 0 15px;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+header nav a:hover {
+    background: white;
+    color: teal;
+    padding: 5px 10px;
+    border-radius: 5px;
+}
+
+
+.hero {
+    background: #f4f4f4;
+    padding: 120px 20px 60px;
+    text-align: center;
+}
+
+#servicio {
+    padding: 60px 20px;
+    background: #f9f9f9;
+    text-align: center;
+}
+
+.servicios {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+}
+
+.card {
+    background: white;
+    margin: 15px;
+    padding: 20px;
+    border-radius: 10px;
+    width: 300px;
+    box-shadow: 0 4px 6px rgba(0,0,0,0.1);
+}
+
+#blog {
+    padding: 60px 20px;
+}
+
+.blog-contenido {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+}
+
+.blog-item {
+    width: 300px;
+    margin: 15px;
+    text-align: center;
+}
+
+.blog-item img {
+    width: 100%;
+    border-radius: 10px;
+}
+
+#galeria {
+    padding: 60px 20px;
+    background: #f9f9f9;
+}
+
+.galeria-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(150px, 1fr));
+    gap: 15px;
+}
+
+.galeria-grid img {
+    width: 100%;
+    border-radius: 10px;
+}
+
+#contacto {
+    padding: 60px 20px;
+    text-align: center;
+}
+
+footer {
+    background: rgb(8, 202, 83);
+    color: white;
+    text-align: center;
+    padding: 15px 0;
+}
+
+@media (max-width: 768px) {
+    header .container {
+        flex-direction: column;
+    }
+
+    .servicios {
+        flex-direction: column;
+    }
+
+    .blog-contenido {
+        flex-direction: column;
+    }
+}* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    line-height: 1.6;
+}
+
+header {
+    background: rgb(12, 209, 78);
+    color: white;
+    padding: 15px 0;
+    position: fixed;
+    width: 100%;
+    top: 0;
+    z-index: 1000;
+}
+
+header .container {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    width: 90%;
+    margin: auto;
+}
+
+header nav a {
+    color: white;
+    margin: 0 15px;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+header nav a:hover {
+    background: white;
+    color: teal;
+    padding: 5px 10px;
+    border-radius: 5px;
+}
+
+.hero {
+    background: #f4f4f4;
+    padding: 120px 20px 60px;
+    text-align: center;
+}
+
+#servicio {
+    padding: 60px 20px;
+    background: #f9f9f9;
+    text-align: center;
+}
+
+.servicios {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+}
+
+.card {
+    background: white;
+    margin: 15px;
+    padding: 20px;
+    border-radius: 10px;
+    width: 300px;
+    box-shadow: 0 4px 6px rgba(0,0,0,0.1);
+}
+
+#blog {
+    padding: 60px 20px;
+}
+
+.blog-contenido {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+}
+
+.blog-item {
+    width: 300px;
+    margin: 15px;
+    text-align: center;
+}
+
+.blog-item img {
+    width: 100%;
+    border-radius: 10px;
+}
+
+#galeria {
+    padding: 60px 20px;
+    background: #f9f9f9;
+}
+
+.galeria-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(150px, 1fr));
+    gap: 15px;
+}
+
+.galeria-grid img {
+    width: 100%;
+    border-radius: 10px;
+}
+
+#contacto {
+    padding: 60px 20px;
+    text-align: center;
+}
+
+footer {
+    background: rgb(12, 207, 54);
+    color: white;
+    text-align: center;
+    padding: 15px 0;
+}
+@media (max-width: 768px) {
+    header .container {
+        flex-direction: column;
+    }
+
+    .servicios {
+        flex-direction: column;
+    }
+
+    .blog-contenido {
+        flex-direction: column;
+    }
+}
